@@ -1,0 +1,36 @@
+# NS Concepts — night ground, indigo surfaces, lime as the one signal colour.
+# Source: NS Concepts brand kit tokens (indigo #3644af, lime #d2ff52, teal #2db6c9, night #0a0f2e).
+mode = "dark"
+
+accent = "#d2ff52"
+selection = "#3644af"
+muted = "#5b6587"
+
+background = "#0a0f2e"
+dark_background = "#070b24"
+darker_background = "#04071a"
+lighter_background = "#161d47"
+
+foreground = "#e6eaf5"
+dark_foreground = "#8a93a8"
+light_foreground = "#cfe9ff"
+bright_foreground = "#ffffff"
+
+hyprland_active_border = "rgba(d2ff52ee) rgba(2db6c9ee) 45deg"
+hyprland_inactive_border = "rgba(3644af88)"
+
+red = "#ef5b73"
+yellow = "#f5d36b"
+orange = "#ff9a5c"
+green = "#d2ff52"
+cyan = "#2db6c9"
+blue = "#7d8cff"
+magenta = "#b59cff"
+brown = "#8a6c52"
+
+bright_red = "#ff8094"
+bright_yellow = "#ffe08f"
+bright_green = "#e2ff8f"
+bright_cyan = "#6fd4e2"
+bright_blue = "#a3aeff"
+bright_magenta = "#cfbfff"
